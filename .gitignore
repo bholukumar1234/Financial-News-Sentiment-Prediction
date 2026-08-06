@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+models/*.pt
+models/*.pkl
+models/*.png
+models/*.csv
+models/finbert_finetuned/
+data/*.csv
+!data/.gitkeep
+!models/.gitkeep
+.DS_Store
